@@ -1,0 +1,71 @@
+2025-07-04 13:34:48,459 - ThunderBot - CRITICAL - Missing required Telegram API configuration
+2025-07-04 13:36:01,267 - ThunderBot - CRITICAL - Missing required Telegram API configuration
+2025-07-04 13:41:04,334 - ThunderBot - ERROR - Error fwd_media copy: Telegram says: [403 CHAT_WRITE_FORBIDDEN] - You don't have rights to send messages in this chat. (caused by "messages.SendMedia")
+Traceback (most recent call last):
+  File "D:\New folder (2)\FileToLink-main\FileToLink-main\Thunder\bot\plugins\stream.py", line 19, in fwd_media
+    return await m_msg.copy(chat_id=Var.BIN_CHANNEL)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\types\messages_and_media\message.py", line 5299, in copy
+    return await send_media(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\methods\messages\send_cached_media.py", line 195, in send_cached_media
+    r = await self.invoke(
+        ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\methods\advanced\invoke.py", line 94, in invoke
+    r = await session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\session\session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\session\session.py", line 390, in send
+    RPCError.raise_it(result, type(data))
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+pyrogram.errors.exceptions.forbidden_403.ChatWriteForbidden: Telegram says: [403 CHAT_WRITE_FORBIDDEN] - You don't have rights to send messages in this chat. (caused by "messages.SendMedia")
+2025-07-04 13:41:04,342 - ThunderBot - ERROR - Failed to forward media for message 93. Skipping.
+2025-07-04 13:41:49,528 - ThunderBot - ERROR - Error fwd_media copy: Telegram says: [403 CHAT_WRITE_FORBIDDEN] - You don't have rights to send messages in this chat. (caused by "messages.SendMedia")
+Traceback (most recent call last):
+  File "D:\New folder (2)\FileToLink-main\FileToLink-main\Thunder\bot\plugins\stream.py", line 19, in fwd_media
+    return await m_msg.copy(chat_id=Var.BIN_CHANNEL)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\types\messages_and_media\message.py", line 5299, in copy
+    return await send_media(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\methods\messages\send_cached_media.py", line 195, in send_cached_media
+    r = await self.invoke(
+        ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\methods\advanced\invoke.py", line 94, in invoke
+    r = await session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\session\session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\session\session.py", line 390, in send
+    RPCError.raise_it(result, type(data))
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+pyrogram.errors.exceptions.forbidden_403.ChatWriteForbidden: Telegram says: [403 CHAT_WRITE_FORBIDDEN] - You don't have rights to send messages in this chat. (caused by "messages.SendMedia")
+2025-07-04 13:41:49,531 - ThunderBot - ERROR - Failed to forward media for message 95. Skipping.
+2025-07-04 13:43:11,446 - ThunderBot - ERROR - Error fwd_media copy: Telegram says: [403 CHAT_WRITE_FORBIDDEN] - You don't have rights to send messages in this chat. (caused by "messages.SendMedia")
+Traceback (most recent call last):
+  File "D:\New folder (2)\FileToLink-main\FileToLink-main\Thunder\bot\plugins\stream.py", line 19, in fwd_media
+    return await m_msg.copy(chat_id=Var.BIN_CHANNEL)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\types\messages_and_media\message.py", line 5299, in copy
+    return await send_media(
+           ^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\methods\messages\send_cached_media.py", line 195, in send_cached_media
+    r = await self.invoke(
+        ^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\methods\advanced\invoke.py", line 94, in invoke
+    r = await session.invoke(
+        ^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\session\session.py", line 422, in invoke
+    return await self.send(query, timeout=timeout)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\session\session.py", line 390, in send
+    RPCError.raise_it(result, type(data))
+  File "C:\Users\admin\AppData\Local\Programs\Python\Python311\Lib\site-packages\pyrogram\errors\rpc_error.py", line 91, in raise_it
+    raise getattr(
+pyrogram.errors.exceptions.forbidden_403.ChatWriteForbidden: Telegram says: [403 CHAT_WRITE_FORBIDDEN] - You don't have rights to send messages in this chat. (caused by "messages.SendMedia")
+2025-07-04 13:43:11,448 - ThunderBot - ERROR - Failed to forward media for message 97. Skipping.
